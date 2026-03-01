@@ -1,0 +1,24 @@
+{
+    "task1_read_fhir_bundle": [
+        {
+            "timestamp": "2026-03-01T15:46:11.509471",
+            "status": "success",
+            "message": "Notes have been saved to clinical_notes_output.txt",
+            "ResourceType": "DocumentReference",
+            "ResourceAttribute": "attachment",
+            "AddtionalResourceType": "DiagnosticReport",
+            "AddtionalResourceAttribute": "presentedForm",
+            "bundle_name": "fhir_bundles/patient1.json",
+            "document_reference_count": 10,
+            "diagnostic_report_count": 25
+        }
+    ],
+    "vector_db_and_genai_model_loading_status": {
+        "timestamp": "2026-03-01T15:46:23.301202",
+        "status": "failure",
+        "message": "Error in process_vector_db_and_genai_model_config: Failed to load embeddings: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.",
+        "embedding_name": "nomic-ai/nomic-embed-text-v1",
+        "input_clinical_note_file": "clinical_notes_output.txt",
+        "model_name": "google/flan-t5-base"
+    }
+}
